@@ -4,7 +4,14 @@ Kryptoměny jsou decentralizované a neregulované _( - většinou )_ virtuáln�
 Distribuovaná decentralizovaná peer-to-peer databáze, která uchovává záznamy, které nelze neoprávněně ovlivnit vnější stranou ani samotnými uzly sítě. 
 
 # Peněženka pro kryptoměnu
-Peněženky, jak již označení napovídá, souží pro uložení kryptoměn. Každá peněženka má veřejnou a privátí adresu, které slouží různým úřelům
+Peněženky, jak již označení napovídá, slouží pro uložení kryptoměn. Peněženek existuje velké množství, ty se ale dělí do pár základních skupin:
+1. Online / Offline
+1. Softwarové / Hardwarové
+1. Desktopové / Mobilní / Papírové
+1. Pro jednu měnu / Více měn
+
+Za nejbezpečnější je označována **offline hardwarová** peněženka, jako je například česká peněženka zvaná **Tretor**, **Ledeger**. 
+Všechny typy peněženek mají veřejnou a privátní adresu, které slouží různým účelům.
 
 ## Veřejná adresa _( public adress )_
 
