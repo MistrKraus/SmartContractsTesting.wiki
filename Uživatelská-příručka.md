@@ -19,7 +19,8 @@ Vyplňte:
 * Optional description: popis
 
 Klikněte na tlačítko **Create**. Požadavek se zobrazí korektorům v záložce **Find Work**.
-![Create Demand - náhled](https://imgur.com/joeJ4qX)
+
+![Create Demand - náhled](https://i.imgur.com/joeJ4qX.png)
 #### My Contracts
 **Binds** - nabídky za korekturu dokumentu od zákazníků
 * Tlačítko Reject - zrušení nabídky korektora
