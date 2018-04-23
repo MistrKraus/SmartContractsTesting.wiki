@@ -1,4 +1,3 @@
-# Postup:<br>
 Nyní máme napsaný smart kontrakt v jazyce Solidity a chceme ho vyslat na blockchain.<br><br>
 **Kroky pro vyslání kontraktu jsou:**<br>
 1. Vytvoření smart kontraktu <br>
