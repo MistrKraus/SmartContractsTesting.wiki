@@ -1,14 +1,5 @@
-Uživatelský manuál
-Registrace
-Přihlášení
-Vytvoření požadavku
-Přijetí korektora
-Přihození k požadavku
-Ohodnocení korektora
-Nahrání opraveného dokumentu
-
-Popis stránek
-Home
+# Popis stránek
+## Home
 
 
 
@@ -16,16 +7,17 @@ Home
 
 
 
-Zákazník:
-Create Demand
+### Zákazník:
+#### Create Demand
 Vyplňte:
-Title - název požadavku
-No. of pages - počet stran dokumentu
-Difficulty - odhadovaná náročnost
-Deadline - datum vypršení platnosti požadavku
-File - tlačítkem Upload nahrajte dokument k opravení
-Optional description: popis
-Klikněte na tlačítko Create. Požadavek se zobrazí korektorům v záložce Find Work.
+* Title - název požadavku
+* No. of pages - počet stran dokumentu
+* Difficulty - odhadovaná náročnost
+* Deadline - datum vypršení platnosti požadavku
+* File - tlačítkem Upload nahrajte dokument k opravení
+* Optional description: popis
+
+Klikněte na tlačítko **Create**. Požadavek se zobrazí korektorům v záložce **Find Work**.
 
 
 
@@ -42,7 +34,7 @@ Tlačítko Accept - přijetí nabídky korektora a vytvoření kontraktu
 
 
 
-Open - požadavky, které jsou přidělené korektorovi a jsou právě v procesu korekce
+Open - požadavky, které jsou přidělené korektorovi a jsou právě v procesu korekce<br>
 Tlačítko Cancel Order - 
 zrušení přidělení požadavku a celého kontraktu
 Tato možnost něco dělá v případě, že uběhla doba platnosti, kterou zákazník na začátku stanovil
