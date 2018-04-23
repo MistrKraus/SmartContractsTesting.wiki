@@ -1,1 +1,133 @@
-tady to zkopčíme
+Uživatelský manuál
+Registrace
+Přihlášení
+Vytvoření požadavku
+Přijetí korektora
+Přihození k požadavku
+Ohodnocení korektora
+Nahrání opraveného dokumentu
+
+Popis stránek
+Home
+
+
+
+
+
+
+
+Zákazník:
+Create Demand
+Vyplňte:
+Title - název požadavku
+No. of pages - počet stran dokumentu
+Difficulty - odhadovaná náročnost
+Deadline - datum vypršení platnosti požadavku
+File - tlačítkem Upload nahrajte dokument k opravení
+Optional description: popis
+Klikněte na tlačítko Create. Požadavek se zobrazí korektorům v záložce Find Work.
+
+
+
+
+
+
+
+
+
+My Contracts
+Binds - nabídky za korekturu dokumentu od zákazníků
+Tlačítko Reject - zrušení nabídky korektora
+Tlačítko Accept - přijetí nabídky korektora a vytvoření kontraktu
+
+
+
+Open - požadavky, které jsou přidělené korektorovi a jsou právě v procesu korekce
+Tlačítko Cancel Order - 
+zrušení přidělení požadavku a celého kontraktu
+Tato možnost něco dělá v případě, že uběhla doba platnosti, kterou zákazník na začátku stanovil
+
+
+Closed - vyřízené požadavky (přijat opravený dokument)
+Tlačítko Download File 
+Stáhne opravený dokument
+Tlačítko Send Review
+Přesměruje na stránku, kde může zákazník ohodnotit korektora
+
+
+Send Review
+Odeslání hodnocení korektora
+Textové pole Review
+Textový komentář k hodnocení korektora
+Číselný vstup Stars
+0-10 hvězdiček
+Tlačítko Send 
+Odešle  hodnocení
+
+
+Korektor:
+Find Work
+Najděte požadavek, o který byste měli zájem.
+Rozklikněte tlačítko + v pravé části požadavku - rozbalí se možnost nabídnout částku, za kterou jste ochotní provést korekci.
+Klikněte na tlačítko Bind. Autor požadavku nyní uvidí vaši nabídku.
+
+
+
+
+
+
+
+
+
+My Contracts
+Binds
+Tlačítko Cancel
+zrušení nabídky na korekturu
+
+
+Open - požadavky, které právě jako korektor opravujete
+Tlačítko Upload File 
+slouží k nahrání opraveného dokumentu
+jakmile dokument nahrajete, požadavek se přesune do Closed
+Tlačítko Cancel
+zrušení korektury, požadavek bude znovu nepřiřazený
+
+
+Closed - požadavky, které korektor už opravil nebo zrušil
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Registrace
+
+Vyplňte: 
+Username - Uživatelské jméno
+Password - Heslo
+Password again - Heslo znovu
+Klikněte na tlačítko Register.
+
+
+
+Přihlášení
+Vyplňte:
+Username - Uživatelské jméno
+Password - Heslo
+Stiskněte tlačítko Login.
+
