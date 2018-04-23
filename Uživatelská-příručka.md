@@ -1,7 +1,7 @@
 # Popis stránek
 ## Home
 
-![Home - náhled](https://i.imgur.com/v70gc8u.png)
+![Home - náhled](https://i.imgur.com/wHC7joo.png)
 
 
 
