@@ -1,4 +1,4 @@
-= Prerequisities:
+Předpoklady:
 * nainstalovaný plugin MetaMask
 
 Plugin MetaMask (nebo prohlížeč Mist) umožní přístup k JavaScriptovému rozhraní Web3.js. <br>
