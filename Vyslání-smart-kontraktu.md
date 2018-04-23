@@ -34,4 +34,5 @@ myContract.new(p1,...,pn,
 Konstrukce ```p1,...,pn``` značí parametry pro konstruktor kontraktu. <br>
 Místo ```sender_address``` doplníme adresu , která je právě v MetaMasku.  <br>
 Za ```bytecode``` dosadíme velmi dlouhý řetězec, který jsme získali v 1.1.3. (BYTECODE->"object"). <br>
-```value_in_wei``` představuje množství peněz, které vložíme do kontraktu.
+```value_in_wei``` představuje množství peněz, které vložíme do kontraktu. <br>
+Po úspěšném či neúspěšném vyslání kontraktu tento kód vypíše do konzole informace o kontraktu nebo o chybě, pokud nastala.
