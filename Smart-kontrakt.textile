@@ -1,0 +1,73 @@
+Smart kontrakt pro naši aplikaci potřebuje uchovat hodnotu peněz, dobu platnosti, adresu korektora a zákazníka. Korektorovi umožní vybrat peníze na svoje konto, pokud má korekci hotovou nebo zrušit kontrakt a poslat částku zákazníkovi, pokud se korekci rozhodne neprovádět. Zákazník má možnost kontrakt vytvořit a po uplynutí stanovené doby má možnost kontrakt také zrušit a poslat peníze na svůj účet.
+
+<h1>Vytvoření kontraktu a atributů</h1>
+
+<pre><code>
+pragma solidity ^0.4.0;
+
+contract escrow {
+    address private customer;
+    address private corrector;
+    uint private expiration_time;
+    uint private creation_time;
+    ...
+}
+
+</code></pre>
+
+<h1>Konstruktor </h1>
+* *_korektor* - adresa korektora
+* *_expiration_time_in_hours* - doba platnosti kontraktu, na které se zákazník s korektorem domluvili v hodinách
+* *msg.sender* - adresa odesílatele kontraktu
+* *now* - systémová proměnná, která udává aktuální čas
+<pre><code>
+function escrow(address _korektor, uint _expiration_time_in_hours) public payable {
+    customer = msg.sender;
+    corrector = _korektor;
+    expiration_time = _expiration_time_in_hours * 1 hours;
+    creation_time = now;
+}
+
+</code></pre> 
+
+<h1>Metoda corrector_done </h1>
+Tato metoda je účinná jen pokud je volána z adresy korektora.
+* *selfdestruct(corrector)* - zničí smart kontrakt a peníze pošle na adresu korektora
+<pre><code>
+  function corrector_done() public returns(string){
+    if(msg.sender == corrector) {
+      selfdestruct(corrector);
+    }
+    else return "You are not the corrector.";
+  }
+</code></pre>
+
+
+<h1>Metoda corrector_cancel </h1>
+Tato metoda je účinná jen pokud je volána z adresy korektora.
+* *selfdestruct(customer)* - zničí smart kontrakt a peníze pošle zpět na adresu zákazníka
+
+<pre><code>
+function corrector_cancel() public returns(string){
+    if(msg.sender == corrector){
+        selfdestruct(customer);
+    }    
+    else return "You are not the corrector.";
+  }
+</code></pre>
+<h1>Metoda customer_cancel </h1>
+Tato metoda je účinná jen pokud je volána z adresy zákazníka.
+* *selfdestruct(customer)* - zničí smart kontrakt a peníze pošle zpět na adresu zákazníka
+
+ <pre><code>
+function customer_cancel() public returns(string){
+    if(msg.sender == customer) {
+        if(creation_time + expiration_time < now){
+            selfdestruct(customer);
+        }
+        else return "Contract has not yet expired.";
+    }
+    else return "You are not the customer.";
+  }
+
+</code></pre> 
