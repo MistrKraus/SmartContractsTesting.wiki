@@ -26,6 +26,6 @@ web3.eth.getAccounts(function(error, accounts) {
     ...
 });
 ```
-Místo ```...``` doplníme tělo callback metody. Proměnná accounts je pole adres a na indexu accounts[0] se nachází řetězec právě vybrané adresy v MetaMasku.
+Místo ```...``` doplníme tělo callback metody. Proměnná accounts je pole adres a na indexu `accounts[0]` se nachází řetězec právě vybrané adresy v MetaMasku.
 
 
