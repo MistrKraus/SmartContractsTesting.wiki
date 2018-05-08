@@ -1,16 +1,16 @@
 Nyní máme napsaný smart kontrakt v jazyce Solidity a chceme ho vyslat na blockchain.<br><br>
 **Kroky pro vyslání kontraktu jsou:**<br>
-1. Vytvoření smart kontraktu <br>
-1.1. Získání **ABI** (Application binary interface) a **bytecode** kontraktu<br>
-1.1.1. Otevřeme stránku https://remix.ethereum.org/ - oficiální stránka Etherea pro vyvíjení, testování a vysílání smart kontraktů. Nabízí přístup jak k oficiálnímu blockchainu Etherea, tak k několika blockchainům určeným k testování. <br>
-1.1.2. Importujeme svůj smart kontrakt a klikneme vpravo pod záložkou **Compile** na tlačítko **Start to compile**.<br>
-1.1.3. Klikneme na **Details** a otevře se okno s informacemi o kontraktu. Nás zajímají části **ABI** a v BYTECODE dlouhý řetězec pod klíčem "**object**", tak si je někam uložíme. V sekci WEB3DEPLOY je ukázkový kód pro vyslání vašeho konkrétního smart kontraktu.<br>
-1.2. Vytvoření kontraktu v JavaScriptu.  <br>
-1.2.1. Nejdříve vytvoříme kontrakt pomocí: <br>
+*  Vytvoření smart kontraktu <br>
+    *  Získání **ABI** (Application binary interface) a **bytecode** kontraktu<br>
+        *  Otevřeme stránku https://remix.ethereum.org/ - oficiální stránka Etherea pro vyvíjení, testování a vysílání smart kontraktů. Nabízí přístup jak k oficiálnímu blockchainu Etherea, tak k několika blockchainům určeným k testování. <br>
+        *  Importujeme svůj smart kontrakt a klikneme vpravo pod záložkou **Compile** na tlačítko **Start to compile**.<br>
+        *  Klikneme na **Details** a otevře se okno s informacemi o kontraktu. Nás zajímají části **ABI** a v BYTECODE dlouhý řetězec pod klíčem "**object**", tak si je někam uložíme. V sekci WEB3DEPLOY je ukázkový kód pro vyslání vašeho konkrétního smart kontraktu.<br>
+    *  Vytvoření kontraktu v JavaScriptu.  <br>
+        *  Nejdříve vytvoříme kontrakt pomocí: <br>
 ``` var myContract = web3.eth.contract(abi);```<br>
 abi kontraktu jsme získali z remix.ethereum.org a dosadíme ho do funkce jako parametr<br>
 
-2. Vyslání smart kontraktu<br>
+*  Vyslání smart kontraktu<br>
 Nyní máme nahraný a uložený kontrakt a můžeme vyslat jeho instanci na Ethereum pomocí myContract.new.<br>
 ```
 
@@ -29,8 +29,8 @@ myContract.new(p1,...,pn,
 ```
 <br>
 
-Konstrukce ```p1,...,pn``` značí parametry pro konstruktor kontraktu. <br>
-Místo ```sender_address``` doplníme adresu , která je právě v MetaMasku.  <br>
-Za ```bytecode``` dosadíme velmi dlouhý řetězec, který jsme získali v 1.1.3. (BYTECODE->"object"). <br>
-```value_in_wei``` představuje množství peněz, které vložíme do kontraktu. <br>
-Po úspěšném či neúspěšném vyslání kontraktu tento kód vypíše do konzole informace o kontraktu nebo o chybě, pokud nastala.
+* Konstrukce ```p1,...,pn``` značí parametry pro konstruktor kontraktu. <br>
+* Místo ```sender_address``` doplníme adresu , která je právě v MetaMasku.  <br>
+* Za ```bytecode``` dosadíme velmi dlouhý řetězec, který jsme získali v 1.1.3. (BYTECODE->"object"). <br>
+* ```value_in_wei``` představuje množství peněz, které vložíme do kontraktu. <br>
+* Po úspěšném či neúspěšném vyslání kontraktu tento kód vypíše do konzole informace o kontraktu nebo o chybě, pokud nastala.
