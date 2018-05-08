@@ -3,19 +3,19 @@ V naší aplikaci máme napsaný Smart kontrakt (viz [zde](https://github.com/Mi
 
 ## Vytvoření kontraktu
 
-* Z MetaMasku získáme **adresu** účtu.
-* Získáme potřebné parametry pro konstruktor kontraktu.
-* Voláme funkci z JavaScriptu, která vyšle kontrakt (zavolá konstruktor).
-* V MetaMasku se objeví informace o transakci a je potřeba transakci potvrdit stiskem tlačítka **SUBMIT**.
-* Z účtu se odebere požadovaná částka a vloží se do Smart kontraktu.
-* Nyní je kontrakt vyslán na blockchain Etherea a čekáme na vytěžení kontraktu.
+1. Z MetaMasku získáme **adresu** účtu.
+2. Získáme potřebné parametry pro konstruktor kontraktu.
+3. Voláme funkci z JavaScriptu, která vyšle kontrakt (zavolá konstruktor).
+4. V MetaMasku se objeví informace o transakci a je potřeba transakci potvrdit stiskem tlačítka **SUBMIT**.
+5. Z účtu se odebere požadovaná částka a vloží se do Smart kontraktu.
+6. Nyní je kontrakt vyslán na blockchain Etherea a čekáme na vytěžení kontraktu.
 
 ## Volání metod kontraktu
-* Z MetaMasku získáme **adresu** účtu.
-* Voláme funkci z JavaScriptu, která zavolá metodu kontraktu.
-* V MetaMasku se objeví informace o transakci a je potřeba transakci potvrdit stiskem tlačítka **SUBMIT**.
-* Z účtu se odebere částka nutná pro vytěžení metody kontraktu.
-* Nyní čekáme na vytěžení dané metody. Po vytěžení budou provedeny požadované změny (převod peněz).
+1. Z MetaMasku získáme **adresu** účtu.
+2. Voláme funkci z JavaScriptu, která zavolá metodu kontraktu.
+3. V MetaMasku se objeví informace o transakci a je potřeba transakci potvrdit stiskem tlačítka **SUBMIT**.
+4. Z účtu se odebere částka nutná pro vytěžení metody kontraktu.
+5. Nyní čekáme na vytěžení dané metody. Po vytěžení budou provedeny požadované změny (převod peněz).
 
 
 
