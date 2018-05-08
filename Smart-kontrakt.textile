@@ -1,6 +1,6 @@
-Smart kontrakt pro naši aplikaci potřebuje uchovat hodnotu peněz, dobu platnosti, adresu korektora a zákazníka. Korektorovi umožní vybrat peníze na svoje konto, pokud má korekci hotovou nebo zrušit kontrakt a poslat částku zákazníkovi, pokud se korekci rozhodne neprovádět. Zákazník má možnost kontrakt vytvořit a po uplynutí stanovené doby má možnost kontrakt také zrušit a poslat peníze na svůj účet.
+Smart kontrakt pro naši aplikaci potřebuje uchovat *částku peněz*, *dobu platnosti*, *adresu korektora* a *zákazníka*. Korektorovi umožní vybrat peníze na svoje konto, pokud má korekci hotovou nebo zrušit kontrakt a poslat částku zákazníkovi, pokud se korekci rozhodne neprovádět. Zákazník má možnost kontrakt vytvořit a po uplynutí stanovené doby má možnost kontrakt také zrušit a poslat peníze na svůj účet.
 
-<h1>Vytvoření kontraktu a atributů</h1>
+<h2>Vytvoření kontraktu a atributů</h2>
 
 <pre><code>
 pragma solidity ^0.4.0;
@@ -15,7 +15,7 @@ contract escrow {
 
 </code></pre>
 
-<h1>Konstruktor </h1>
+<h2>Konstruktor </h2>
 * *_korektor* - adresa korektora
 * *_expiration_time_in_hours* - doba platnosti kontraktu, na které se zákazník s korektorem domluvili v hodinách
 * *msg.sender* - adresa odesílatele kontraktu
@@ -30,7 +30,7 @@ function escrow(address _korektor, uint _expiration_time_in_hours) public payabl
 
 </code></pre> 
 
-<h1>Metoda corrector_done </h1>
+<h2>Metoda corrector_done </h2>
 Tato metoda je účinná jen pokud je volána z adresy korektora.
 * *selfdestruct(corrector)* - zničí smart kontrakt a peníze pošle na adresu korektora
 <pre><code>
@@ -43,7 +43,7 @@ Tato metoda je účinná jen pokud je volána z adresy korektora.
 </code></pre>
 
 
-<h1>Metoda corrector_cancel </h1>
+<h2>Metoda corrector_cancel </h2>
 Tato metoda je účinná jen pokud je volána z adresy korektora.
 * *selfdestruct(customer)* - zničí smart kontrakt a peníze pošle zpět na adresu zákazníka
 
@@ -55,7 +55,7 @@ function corrector_cancel() public returns(string){
     else return "You are not the corrector.";
   }
 </code></pre>
-<h1>Metoda customer_cancel </h1>
+<h2>Metoda customer_cancel </h2>
 Tato metoda je účinná jen pokud je volána z adresy zákazníka.
 * *selfdestruct(customer)* - zničí smart kontrakt a peníze pošle zpět na adresu zákazníka
 
