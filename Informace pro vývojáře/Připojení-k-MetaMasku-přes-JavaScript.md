@@ -1,8 +1,8 @@
-Předpoklady:
+## Předpoklady:
 * nainstalovaný plugin MetaMask
 
 Plugin MetaMask (nebo prohlížeč Mist) umožní přístup k JavaScriptovému rozhraní Web3.js. <br>
-# Konstrukce pro vytvoření instance web3: <br>
+## Konstrukce pro vytvoření instance web3: <br>
 ```javascript
     window.addEventListener('load', function() {
 
@@ -19,7 +19,7 @@ Plugin MetaMask (nebo prohlížeč Mist) umožní přístup k JavaScriptovému r
 ```
 
 
-# Funkce pro získání adresy účtu z MetaMasku: <br>
+## Funkce pro získání adresy účtu z MetaMasku: <br>
 Voláním asynchronní funkce `web3.eth.getAccounts` získáme přístup k uloženým adresám v MetaMasku a v callbacku této funkce někam právě zvolenou adresu uložíme.
 ```javascript
 web3.eth.getAccounts(function(error, accounts) {
