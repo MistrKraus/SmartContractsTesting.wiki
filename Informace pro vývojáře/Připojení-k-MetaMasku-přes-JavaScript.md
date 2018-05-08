@@ -1,7 +1,7 @@
 ## Předpoklady:
 * nainstalovaný plugin MetaMask
 
-Plugin MetaMask (nebo prohlížeč Mist) umožní přístup k JavaScriptovému rozhraní Web3.js. <br>
+Plugin MetaMask (nebo prohlížeč Mist) umožní přístup k JavaScriptovému rozhraní Web3.js a to nám umožní manipulovat s kontrakty atd. <br>
 ## Konstrukce pro vytvoření instance web3: <br>
 ```javascript
     window.addEventListener('load', function() {
