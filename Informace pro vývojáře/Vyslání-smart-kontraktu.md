@@ -12,7 +12,7 @@ abi kontraktu jsme získali z remix.ethereum.org a dosadíme ho do funkce jako p
 
 *  Vyslání smart kontraktu<br>
 Nyní máme nahraný a uložený kontrakt a můžeme vyslat jeho instanci na Ethereum pomocí myContract.new.<br>
-```
+```JavaScript
 
 myContract.new(p1,...,pn,
 		{
