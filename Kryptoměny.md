@@ -11,7 +11,7 @@ Peněženky, jak již označení napovídá, slouží pro uložení kryptoměn. 
 1. Pro jednu měnu / Více měn
 
 Za nejbezpečnější je označována **offline hardwarová** peněženka, jako je například česká peněženka zvaná **Tretor**, **Ledeger**. 
-Všechny typy peněženek mají veřejnou a privátní adresu, které slouží různým účelům.
+Všechny typy peněženek mají veřejnou a privátní adresu, které slouží různým účelům. Obě adresy mají délku 20 bytů ( 40 znaků) plus _0x_.
 
 ## Veřejná adresa _( public adress )_
 
