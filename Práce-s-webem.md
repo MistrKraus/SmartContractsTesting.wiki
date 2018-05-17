@@ -40,9 +40,6 @@ _**Disclaimer: Tento návod je aktuální k 17.5.2018 a popisuje pouze jeden z m
 1. Založení účtu:
    1. Ve svém prohlížeči rozklikněte plugin MetaMask (v Chrome vpravo nahoře).
    1. Objeví se formulář, kde vyplňte heslo, které chcete pro přihlášení k adrese používat.
-
-![MetaMask registrace](https://imgur.com/M6oI7xE)
-
    1. MetaMask vám vygeneruje seed - řetězec slov, které identifikují váš účet. Je důležité si seed někam uložit. 
    1. Účet v MetaMasku je svázaný s vaším prohlížečem, pokud byste chtěli používat vytvořený účet na jiném zařízení, musíte vyplnit seed, který vám byl při vytvoření účtu vygenerován.
    1. Po uložení seedu klikněte na "I´VE COPIED IT SOMEWHERE SAFE".
@@ -57,22 +54,15 @@ _**Disclaimer: Tento návod je aktuální k 17.5.2018 a popisuje pouze jeden z m
 1. Pro registraci na našich stránkách klikněte na tlačítko Sign Up v pravém horním rohu.
 1. Budete přesměřováni na stránku s formulářem pro vyplnění uživatelského jména (Username) a emailu.
 1. Dále je třeba vyplnit adresu vašeho MetaMask účtu. To se nedělá ručně, ale automaticky, pokud máme nainstalovaný plugin MetaMask v prohlížeči a jsme v něm přihlášeni. 
-![Vyplněná adresa](https://imgur.com/wpiu9M0)
    1. Pokud podmínky nejsou splněny, je pole nastaveno na undefined. 
    1. Pokud jsou tyto podmínky splněny a pole MetaMask Address je stále nevyplněno, zkuste obnovit stránku. 
-![MetaMask adresa není nastavena.](https://imgur.com/LJPHav9)
-
 1. Návod k vytvoření MetaMask účtu viz výše.
 
 
 ## Přihlášení na web
 1. Pro přihlášení do webové aplikace stiskněte tlačítko Sign In v pravém horním rohu.
 1. Pokud je vaše adresa z MetaMasku v aplikaci zaregistrovaná, proběhne přihlášení a budete přesměrováni na úvodní stránku.
-
-![Úvodní stránka](https://imgur.com/0vRAvtg)
-
 1. Pokud přihlášení neproběhne, vypíše se upozornění pro přihlášení se v MetaMasku ke správné adrese.
-![MetaMask nenalezen](https://imgur.com/bFWhBSV)
 
 ## Vytvoření požadavku na korekturu
 
