@@ -1,4 +1,8 @@
+Na této stránce je podrobný _"krok za krokem"_ postup, od prvního nákupu Etherea po napsání recenze korektorovi na našem webu.
+ 
 Ethereum je virtuální měna _( kryptoměna )_ - nejznámější je _bitcoin_. Narozdíl od blockchainu bitcoinu běží navíc v ethereum síti virtuální stroj, zajišťující běh _"smart kontraktů"_. Smart kontrakt je označení pro program, který zajišťuje a ověřuje provedení kontraktu.
+
+_**Disclaimer: Tento návod je aktuální k 17.5.2018 a popisuje pouze jeden z mnoha možných postupů.**_
 
 # Nákup Etherea
 1. Zaregistrujte se na burze obchodující s Etherem, která akceptuje fiat měny _( klasické měny jako např: USD, EUR, CZK )_. Takovou burzou je například **Coinbase** - registrace [ZDE](https://www.coinbase.com/join/5a7824b52738600735a4528a).
@@ -25,4 +29,20 @@ Ethereum je virtuální měna _( kryptoměna )_ - nejznámější je _bitcoin_. 
       1. Klikněte na _Buy Ethereum_.
       1. Potvrďte nákup _Confirm Buy_ - Do několika minut se do Vaší Coinbase peněženky připíše Eth.
 
-# Odesílání & přijímání Etherea
+# Vytvoření MetaMask účtu
+
+# Odeslání Etherea do MetaMask účtu
+
+# Registrace na webu
+
+# Vytvoření požadavku na korekturu
+
+# Nabídnutí korektury
+
+# Přijetí nabídky
+
+# Stažení souboru ke korektuře
+
+# Nahrání opraveného souboru
+
+# Napsání recenze
