@@ -4,7 +4,7 @@ Ethereum je virtuální měna _( kryptoměna )_ - nejznámější je _bitcoin_. 
 
 _**Disclaimer: Tento návod je aktuální k 17.5.2018 a popisuje pouze jeden z mnoha možných postupů.**_
 
-# Nákup Etherea
+## Nákup Etherea
 1. Zaregistrujte se na burze obchodující s Etherem, která akceptuje fiat měny _( klasické měny jako např: USD, EUR, CZK )_. Takovou burzou je například **Coinbase** - registrace [ZDE](https://www.coinbase.com/join/5a7824b52738600735a4528a).
 1. Ověřte svou identitu vyfocením občanského / řidičského průkazu.
 1. Na Coinbase lze kryptoměny nakupovat dvěma způsoby:
@@ -29,20 +29,20 @@ _**Disclaimer: Tento návod je aktuální k 17.5.2018 a popisuje pouze jeden z m
       1. Klikněte na _Buy Ethereum_.
       1. Potvrďte nákup _Confirm Buy_ - Do několika minut se do Vaší Coinbase peněženky připíše Eth.
 
-# Vytvoření MetaMask účtu
+## Vytvoření MetaMask účtu
 
-# Odeslání Etherea do MetaMask účtu
+## Odeslání Etherea do MetaMask účtu
 
-# Registrace na webu
+## Registrace na webu
 
-# Vytvoření požadavku na korekturu
+## Vytvoření požadavku na korekturu
 
-# Nabídnutí korektury
+## Nabídnutí korektury
 
-# Přijetí nabídky
+## Přijetí nabídky
 
-# Stažení souboru ke korektuře
+## Stažení souboru ke korektuře
 
-# Nahrání opraveného souboru
+## Nahrání opraveného souboru
 
-# Napsání recenze
+## Napsání recenze
