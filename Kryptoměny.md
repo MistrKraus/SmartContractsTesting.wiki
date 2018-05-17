@@ -3,12 +3,12 @@ Kryptoměny jsou decentralizované a neregulované _( - většinou )_ virtuáln�
 # Blockchain
 Distribuovaná decentralizovaná peer-to-peer databáze, která uchovává záznamy, které nelze neoprávněně ovlivnit vnější stranou ani samotnými uzly sítě. 
 
-# Peněženka pro kryptoměnu
-Peněženky slouží pro uchování kryptoměn (v jedné peněžence může být uloženo i více druhý kryptoměn), kontrolu zůstatku a jejich odesílání. Fungují spíše jako učetní kniha, než jako peněženka - Jsou v ní uloženy všechny záznamy o platbách a přijetí měn. Peněženka má tři důležité řetězce: **Privátní klíč**, **Veřejný klíč** a **Adresu**. Privátní klíč umožňuje manipulaci s obsahem peněženky, proto ho ** nikdy s nikým nesdílejte**. Veřejný klíč Adresa slouží k přijímání obnosu - Pokud chceme od někoho přijmout kryptoměnu, tuto adresu mu poskytneme. Adresa slouží pouze k jednorázovému užití. **Privátní klíč** je základním kamenem peněženky, jedná se o náhodně vygenerovaný řetězec písmen a znaků. Tento klíč **s nikým nikdy nesdílejte!**. Slouží k přístupu a manipulaci s obsahem peněženky. Z privátního klíče se hashováním generuje **Veřejný klíč**, který slouží pro přijímání Peněženek existuje velké množství, ty se ale dělí do pár základních skupin:
+# Peněženka pro kryptoměny
+Peněženky slouží pro uchování kryptoměn, kontrolu zůstatku a jejich odesílání. Fungují spíše jako učetní kniha, než jako peněženka - Jsou v ní uloženy všechny záznamy o platbách a přijetí měn. Peněženka má tři důležité řetězce: **Privátní klíč**, **Veřejný klíč** a **Adresu**. Privátní klíč umožňuje manipulaci s obsahem peněženky, proto ho **nikdy s nikým nesdílejte**, dále vytváří digitální podpis, veřejný klíč potvrzuje, že je podpis skutečně Váš ( patří ke konkrétnímu privátnímu klíči ). Veřejný klíč je od privátního matematicky odvozen, kdokoli do něj může něco zašifrovat, ale obsah lze prohlížet pouze s klíčem privátním. Adresa je hash veřejného klíče, slouží k jednorázovému přijmutí měny - Pokud chceme od někoho přijmout kryptoměnu, peněženka Vám vygeneruje adresu, kterou protistraně poskytneme. Peněženek existuje velké množství a typů, ty se ale dělí do pár základních skupin:
 1. Online / Offline
 1. Softwarové / Hardwarové
 1. Desktopové / Mobilní / Papírové
 1. Pro jednu měnu / Více měn
+1. Deterministické / Diskrétní
 
 Za nejbezpečnější je označována **offline hardwarová** peněženka, jako je například česká peněženka zvaná **Tretor**, dále existuje například **Ledeger**. 
-Všechny typy peněženek mají veřejnou a privátní adresu. Privátní adresa určuje, komu veřejné adresy Obě adresy mají délku 20 bytů ( 40 znaků) plus _0x_.
