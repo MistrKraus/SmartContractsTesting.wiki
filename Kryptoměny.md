@@ -14,4 +14,4 @@ Peněženky slouží pro uchování kryptoměn, kontrolu zůstatku a jejich odes
 Za nejbezpečnější je označována **offline hardwarová** peněženka, jako je například _česká peněženka_ zvaná **Tretor**, dále existuje například **Ledeger**. 
 
 # Odesílání & přijímání kryptoměn
-K odeslání kryptoměny je potřeba samozřejmě přístup do peněženky, poté už jen adresa peněženky, kam obnos chcete odeslat. Každá transakce je realizována takzvanými **těžaři** - počítače, které poskytují svůj výpočetní výkon, k zápisu těchto transakcí. Pro validní transakci je potřeba 
+K odeslání kryptoměny je potřeba samozřejmě přístup do peněženky, poté už jen adresa peněženky, kam obnos chcete odeslat. Každá transakce je realizována takzvanými **těžaři** - počítače, které poskytují svůj výpočetní výkon, k zápisu těchto transakcí. V transakci je veřejný klíč znám až poté, co je měna "utracena" - validována. Validace je prováděna porovnáním digitálního otisku s veřejným klíčem, těžaři potvrzují, že privátní klíč skutečně udělal digitální otisk pro tuto transakci, poté zkontrolují zda má veřejný klíč stejný hash jako výstupní transakce. Až poté je transakce validována a měna utracena.
