@@ -12,3 +12,6 @@ Peněženky slouží pro uchování kryptoměn, kontrolu zůstatku a jejich odes
 1. Deterministické / Diskrétní
 
 Za nejbezpečnější je označována **offline hardwarová** peněženka, jako je například _česká peněženka_ zvaná **Tretor**, dále existuje například **Ledeger**. 
+
+# Odesílání & přijímání kryptoměn
+K odeslání kryptoměny je potřeba samozřejmě přístup do peněženky, poté už jen adresa peněženky, kam obnos chcete odeslat. Každá transakce je realizována takzvanými **těžaři** - počítače, které poskytují svůj výpočetní výkon, k zápisu těchto transakcí. Pro validní transakci je potřeba 
