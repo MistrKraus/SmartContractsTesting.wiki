@@ -35,6 +35,8 @@ _**Disclaimer: Tento návod je aktuální k 17.5.2018 a popisuje pouze jeden z m
 
 ## Registrace na webu
 
+## Přihlášení na web
+
 ## Vytvoření požadavku na korekturu
 
 ## Nabídnutí korektury
