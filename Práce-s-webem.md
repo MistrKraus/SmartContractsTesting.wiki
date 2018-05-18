@@ -109,17 +109,6 @@ Pokud jste v situaci, kdy vám zákazník přiřadil požadavek na korekturu a c
 
 
 ## Zrušení přidělení požadavku korektorem
-Pokud z nějakého důvodu chcete vrátit požadavek na korekturu zpět zákazníkovi a zrušit kontrakt, máte jako korektor po celou dobu možnost korekturu zrušit a peníze z kontraktu se převedou na zákazníkovo adresu.
-1. Klikněte na _My Contracts_ v menu nalevo.
-1. Přejděte do sekce _My Corrections_ -> _Open_.
-1. Najděte a rozklikněte požadavek na korekturu, který chcete zrušit.
-1. Zobrazí se:
-   1. _Download File_ - tlačítko pro stažení dokumentu k opravení
-   1. _Upload File_ - tlačítko pro nahrání opraveného dokumentu
-   1. _Cancel_ - tlačítko pro zrušení přidělení korektury
-1. Pro zrušení korektury stiskněte tlačítko _Cancel_ a požadavek bude odebrán ze sekce _Open_.
-
-## Zrušení přidělení požadavku korektorem
 Pokud z nějakého důvodu chcete vrátit požadavek na korekturu zpět zákazníkovi a zrušit kontrakt, máte jako korektor možnost korekturu zrušit do té doby, než si stáhnete dokument k opravě. Pokud tak učiníte, peníze z kontraktu se převedou na zákazníkovo adresu.
 1. Klikněte na _My Contracts_ v menu nalevo.
 1. Přejděte do sekce _My Corrections_ -> _Open_.
