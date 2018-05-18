@@ -86,6 +86,15 @@ _**Disclaimer: Tento návod je aktuální k 17.5.2018 a popisuje pouze jeden z m
 1. Poté klikněte na tlačítko _Bind_, čímž se vaše nabídka odešle zákazníkovi ke schválení.
 
 ## Přijetí nabídky
+Pokud máte zadaný požadavek na korekturu a korektoři vám dali nabídky ceny za korekturu, můžete se rozhodnout některou z nabídek přijmout.
+1. Klikněte v menu nalevo na záložku _My Contracts_.
+1. Přejděte do sekce _Sent For Correction_ -> _Binds_.
+1. V této sekci vidíte nabídky od korektorů. Klikněte na nabídku, kterou chcete přijmout.
+1. Zobrazí se:
+   1. _Reject_ - tlačítko pro odmítnutí nabídky
+   1. _Accept_ - tlačítko pro přijetí nabídky
+1. Pro přijetí klikněte na tlačítko _Accept_
+1. Požadavek se nyní přesunul ze sekce _Binds_ do sekce _Open_, byl vytvořen _smart kontrakt_ a korektorovi byl přidělen požadavek.
 
 ## Stažení souboru ke korektuře
 Pokud jste v situaci, kdy vám zákazník přiřadil požadavek na korekturu a chcete si stáhnout dokument k opravě, postupujte podle následujících pokynů.
