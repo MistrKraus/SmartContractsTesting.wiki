@@ -86,3 +86,19 @@ _**Disclaimer: Tento návod je aktuální k 17.5.2018 a popisuje pouze jeden z m
 ## Nahrání opraveného souboru
 
 ## Napsání recenze
+Pokud vám korektor poslal opravený soubor, máte možnost ohodnotit jeho korekci.
+1. Pro ohodnocení korekce v menu na levé straně klikněte na záložku _My Contracts_.
+1. Přejděte do sekce _Sent For Correction_ -> _Closed_.
+1. Rozklikněte korekturu, kterou chcete ohodnotit.
+1. Zobrazí se tlačítko _Download File_ a tlačítko _Send Review_.
+   1. Tlačítko _Download File_ stáhne opravený soubor.
+   1. Tlačítko _Send Review_ vás přesměruje na stránku s formulářem pro vyplnění ohodnocení.
+1. Stiskněte tlačítko _Send Review_.
+1. Vyplňte: 
+   1. vstupní pole _Review_ - napište stručné slovní hodnocení korekce
+   1. vstupní pole _Stars_ - ohodnoťte korekturu 1-10 hvězdičkami (1 - nejhorší, 10 - nejlepší)
+1. Stiskněte tlačítko _Send_.
+1. Úspěšně jste odeslali hodnocení za korekturu a budete přesměrováni na úvodní stránku aplikace.
+
+
+
