@@ -108,18 +108,6 @@ Pokud jste v situaci, kdy vám zákazník přiřadil požadavek na korekturu a c
 1. Klikněte na tlačítko _Download File_ a započne stahování dokumentu.
 
 
-## Stažení souboru ke korektuře
-Pokud jste v situaci, kdy vám zákazník přiřadil požadavek na korekturu a chcete si stáhnout dokument k opravě, postupujte podle následujících pokynů.
-1. Klikněte vlevo v menu na záložku _My Contracts_.
-1. Přejděte do sekce _My Corrections_ -> _Open_.
-1. Klikněte na požadavek, jehož dokument chcete stáhnout.
-1. Zobrazí se:
-   1. _Download File_ - tlačítko pro stažení dokumentu k opravě
-   1. _Upload File_ - nahrání opraveného dokumentu - tlačítko se zobrazí po prvním stažení dokumentu k opravě
-   1. _Cancel_ - tlačítko pro zrušení přidělení požadavku
-1. Klikněte na tlačítko _Download File_ a započne stahování dokumentu.
-
-
 ## Zrušení přidělení požadavku korektorem
 Pokud z nějakého důvodu chcete vrátit požadavek na korekturu zpět zákazníkovi a zrušit kontrakt, máte jako korektor po celou dobu možnost korekturu zrušit a peníze z kontraktu se převedou na zákazníkovo adresu.
 1. Klikněte na _My Contracts_ v menu nalevo.
