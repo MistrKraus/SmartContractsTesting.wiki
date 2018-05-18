@@ -78,6 +78,12 @@ _**Disclaimer: Tento návod je aktuální k 17.5.2018 a popisuje pouze jeden z m
 1. Nyní jste vytvořili požadavek.
 
 ## Nabídnutí korektury
+1. Klikněte na _Find Work_ pro přesměrování na stránku pro nabízení korektury.
+1. Po načtení stránky uvidíte nadpisy (title, pages, difficulty, deadline) a pod nimi jednotlivé nabídky korektur od zákazníků.
+1. Pro vytvoření nabídky rozklikněte zvolený řádek s nabídkou od zákazníka.
+1. Po rozkliknutí řádku se objeví číselné vstupní pole _ETH_ a tlačítko _Bind_.
+1. Do číselného vstupního pole vložte hodnotu částky v ETH, za kterou jste ochotni korekturu udělat.
+1. Poté klikněte na tlačítko _Bind_, čímž se vaše nabídka odešle zákazníkovi ke schválení.
 
 ## Přijetí nabídky
 
