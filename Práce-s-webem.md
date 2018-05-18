@@ -84,6 +84,18 @@ _**Disclaimer: Tento návod je aktuální k 17.5.2018 a popisuje pouze jeden z m
 ## Stažení souboru ke korektuře
 
 ## Nahrání opraveného souboru
+1. Pokud máte dokument opravený a chcete ho skutečně nahrát jako finální verzi, stiskněte záložku _My Contracts_ v menu nalevo.
+1. Přejděte do sekce _My Corrections_ -> _Open_.
+1. Rozklikněte požadavek, který chcete dokončit nahráním souboru.
+1. Zobrazí se tlačítka:
+   1. _Download File_ - stáhne soubor, který měl být opraven
+   1. _Upload File_ - přesměruje vás na stránku, kde se dá nahrát soubor
+   1. _Cancel_ - zrušení korektury, peníze se vrátí zákazníkovi
+1. Klikněte na tlačítko _Upload File_ a budete přesměrováni na stránku s možností nahrání souboru.
+1. Klikněte na tlačítko _Vybrat soubor_ pod nadpisem _File_ a ze souborů vyberte opravený dokument. **Pozor, odevzdáváte finální verzi!**
+1. Klikněte na tlačítko _Upload_. Tím se nahraje soubor, obdržíte smluvenou částku a budete přesměrováni do záložky _My Contracts_.
+
+
 
 ## Napsání recenze
 Pokud vám korektor poslal opravený soubor, máte možnost ohodnotit jeho korekci.
