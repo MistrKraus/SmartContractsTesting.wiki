@@ -82,6 +82,16 @@ _**Disclaimer: Tento návod je aktuální k 17.5.2018 a popisuje pouze jeden z m
 ## Přijetí nabídky
 
 ## Stažení souboru ke korektuře
+Pokud jste v situaci, kdy vám zákazník přiřadil požadavek na korekturu a chcete si stáhnout dokument k opravě, postupujte podle následujících pokynů.
+1. Klikněte vlevo v menu na záložku _My Contracts_.
+1. Přejděte do sekce _My Corrections_ -> _Open_.
+1. Klikněte na požadavek, jehož dokument chcete stáhnout.
+1. Zobrazí se:
+   1. _Download File_ - tlačítko pro stažení dokumentu k opravě
+   1. _Upload File_ - nahrání opraveného dokumentu - tlačítko se zobrazí po prvním stažení dokumentu k opravě
+   1. _Cancel_ - tlačítko pro zrušení přidělení požadavku
+1. Klikněte na tlačítko _Download File_ a započne stahování dokumentu.
+
 
 ## Nahrání opraveného souboru
 1. Pokud máte dokument opravený a chcete ho skutečně nahrát jako finální verzi, stiskněte záložku _My Contracts_ v menu nalevo.
