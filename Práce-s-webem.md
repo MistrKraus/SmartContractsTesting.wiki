@@ -108,19 +108,48 @@ Pokud jste v situaci, kdy vám zákazník přiřadil požadavek na korekturu a c
 1. Klikněte na tlačítko _Download File_ a započne stahování dokumentu.
 
 
-## Nahrání opraveného souboru
-1. Pokud máte dokument opravený a chcete ho skutečně nahrát jako finální verzi, stiskněte záložku _My Contracts_ v menu nalevo.
+## Stažení souboru ke korektuře
+Pokud jste v situaci, kdy vám zákazník přiřadil požadavek na korekturu a chcete si stáhnout dokument k opravě, postupujte podle následujících pokynů.
+1. Klikněte vlevo v menu na záložku _My Contracts_.
 1. Přejděte do sekce _My Corrections_ -> _Open_.
-1. Rozklikněte požadavek, který chcete dokončit nahráním souboru.
-1. Zobrazí se tlačítka:
-   1. _Download File_ - stáhne soubor, který měl být opraven
-   1. _Upload File_ - přesměruje vás na stránku, kde se dá nahrát soubor
-   1. _Cancel_ - zrušení korektury, peníze se vrátí zákazníkovi
-1. Klikněte na tlačítko _Upload File_ a budete přesměrováni na stránku s možností nahrání souboru.
-1. Klikněte na tlačítko _Vybrat soubor_ pod nadpisem _File_ a ze souborů vyberte opravený dokument. **Pozor, odevzdáváte finální verzi!**
-1. Klikněte na tlačítko _Upload_. Tím se nahraje soubor, obdržíte smluvenou částku a budete přesměrováni do záložky _My Contracts_.
+1. Klikněte na požadavek, jehož dokument chcete stáhnout.
+1. Zobrazí se:
+   1. _Download File_ - tlačítko pro stažení dokumentu k opravě
+   1. _Upload File_ - nahrání opraveného dokumentu - tlačítko se zobrazí po prvním stažení dokumentu k opravě
+   1. _Cancel_ - tlačítko pro zrušení přidělení požadavku
+1. Klikněte na tlačítko _Download File_ a započne stahování dokumentu.
 
 
+## Zrušení přidělení požadavku korektorem
+Pokud z nějakého důvodu chcete vrátit požadavek na korekturu zpět zákazníkovi a zrušit kontrakt, máte jako korektor po celou dobu možnost korekturu zrušit a peníze z kontraktu se převedou na zákazníkovo adresu.
+1. Klikněte na _My Contracts_ v menu nalevo.
+1. Přejděte do sekce _My Corrections_ -> _Open_.
+1. Najděte a rozklikněte požadavek na korekturu, který chcete zrušit.
+1. Zobrazí se:
+   1. _Download File_ - tlačítko pro stažení dokumentu k opravení
+   1. _Upload File_ - tlačítko pro nahrání opraveného dokumentu
+   1. _Cancel_ - tlačítko pro zrušení přidělení korektury
+1. Pro zrušení korektury stiskněte tlačítko _Cancel_ a požadavek bude odebrán ze sekce _Open_.
+
+## Zrušení přidělení požadavku korektorem
+Pokud z nějakého důvodu chcete vrátit požadavek na korekturu zpět zákazníkovi a zrušit kontrakt, máte jako korektor možnost korekturu zrušit do té doby, než si stáhnete dokument k opravě. Pokud tak učiníte, peníze z kontraktu se převedou na zákazníkovo adresu.
+1. Klikněte na _My Contracts_ v menu nalevo.
+1. Přejděte do sekce _My Corrections_ -> _Open_.
+1. Najděte a rozklikněte požadavek na korekturu, který chcete zrušit.
+1. Zobrazí se:
+   1. _Download File_ - tlačítko pro stažení dokumentu k opravení
+   1. _Cancel_ - tlačítko pro zrušení přidělení korektury
+1. Pro zrušení korektury stiskněte tlačítko _Cancel_ a požadavek bude odebrán ze sekce _Open_.
+
+## Zrušení přidělení požadavku Zákazníkem
+Pokud jste jako zákazník přidělili požadavek nějakému korektorovi a korektor do expirační doby neodevzdal opravený dokument, máte možnost zrušit přidělení požadavku na korekturu a vrátí se vám částka uložená v kontraktu. Zrušit kontrakt máte možnost také do té doby,než si korektor stáhne daný dokument. Pokud chcete zrušit kontrakt, postupujte podle následujících pokynů.
+1. Klikněte v menu nalevo na záložku _My Contracts_
+1. Přejděte do sekce _Sent For Correction_ -> _Open_.
+1. Klikněte na kontrakt, který chcete zrušit.
+1. Mohou se objevit dvě možnosti:
+   1. upozornění _"File already downloaded by corrector - can't be canceled."_. To znamená, že korektor si soubor už stáhl a momentálně není možné kontrakt zrušit.
+   1. Tlačítko _Cancel Order_ - zruší kontrakt a peníze převede zpět na účet zákazníka.
+1. Požadavek zmizí ze sekce _Open_.
 
 ## Napsání recenze
 Pokud vám korektor poslal opravený soubor, máte možnost ohodnotit jeho korekci.
