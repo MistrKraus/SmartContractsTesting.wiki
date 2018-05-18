@@ -65,6 +65,17 @@ _**Disclaimer: Tento návod je aktuální k 17.5.2018 a popisuje pouze jeden z m
 1. Pokud přihlášení neproběhne, vypíše se upozornění pro přihlášení se v MetaMasku ke správné adrese.
 
 ## Vytvoření požadavku na korekturu
+1. Pro vytvoření požadavku na korekturu klikněte v menu nalevo na záložku _Create Demand_.
+1. Zobrazí se stránka s formulářem pro vytvoření požadavku.
+1. Vyplňte:
+   1. _Title_ - název požadavku
+   1. _No. of pages_ - počet stránek dokumentu ke korekci
+   1. _Difficulty_ - očekávaná obtížnost korekce
+   1. _Deadline_ - datum expirace kontraktu
+   1. _Optional description_ - pokud chcete, můžete k požadavku přidat stručný popis
+1. Stiskněte tlačítko _Vybrat_ soubor pod nápisem _File_ a vyberte dokument, který chcete opravit.
+1. Stiskněte tlačítko _Create_.
+1. Nyní jste vytvořili požadavek.
 
 ## Nabídnutí korektury
 
