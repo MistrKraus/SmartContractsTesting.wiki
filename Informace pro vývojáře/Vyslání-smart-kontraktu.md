@@ -32,5 +32,6 @@ myContract.new(p1,...,pn,
 * Konstrukce ```p1,...,pn``` značí parametry pro konstruktor kontraktu. <br>
 * Místo ```sender_address``` doplníme adresu , která je právě v MetaMasku.  <br>
 * Za ```bytecode``` dosadíme velmi dlouhý řetězec, který jsme získali v 1.1.3. (BYTECODE->"object"). <br>
-* ```value_in_wei``` představuje množství peněz, které vložíme do kontraktu. <br>
+* ```value_in_wei``` představuje množství peněz, které vložíme do kontraktu v jednotkách wei (1 eth = 1000000000000000000 wei = 10<sup>18</sup> wei). <br>
 * Po úspěšném či neúspěšném vyslání kontraktu tento kód vypíše do konzole informace o kontraktu nebo o chybě, pokud nastala.
+* ```gas``` představuje limit paliva (peníze), které může kontrakt při běhu spotřebovat. Většinou se nastavuje na  velkou částku, aby nepřestal v průběhu pracovat.
